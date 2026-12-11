@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/track_root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="14dp" android:background="@drawable/widget_background">
+ <LinearLayout android:id="@+id/track_header" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+   <TextView android:id="@+id/track_title" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="MIS HÁBITOS" android:maxLines="1" android:ellipsize="end" android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.08" android:textColor="#0b7f70" />
+   <TextView android:id="@+id/track_streak" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔥 0 días" android:textSize="12sp" android:textColor="#0b7f70" />
+  </LinearLayout>
+  <TextView android:id="@+id/track_metric" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Tu día, a un toque" android:textSize="24sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" android:textColor="#0d1220" />
+  <TextView android:id="@+id/track_hint" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Marca tus hábitos desde aquí" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" android:textColor="#5b6678" />
+ </LinearLayout>
+ <ProgressBar android:id="@+id/track_progress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="5dp" android:layout_marginTop="9dp" android:layout_marginBottom="8dp" android:progressDrawable="@drawable/widget_progress" android:max="100" android:progress="0" android:importantForAccessibility="no" />
+ <LinearLayout android:id="@+id/track_week" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="44dp" android:layout_marginBottom="6dp">
+  <TextView android:id="@+id/track_day_0" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center" android:text="L&#10;·" android:textSize="12sp" android:textColor="#5b6678" />
+  <TextView android:id="@+id/track_day_1" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center" android:text="M&#10;·" android:textSize="12sp" android:textColor="#5b6678" />
+  <TextView android:id="@+id/track_day_2" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center" android:text="X&#10;·" android:textSize="12sp" android:textColor="#5b6678" />
+  <TextView android:id="@+id/track_day_3" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center" android:text="J&#10;·" android:textSize="12sp" android:textColor="#5b6678" />
+  <TextView android:id="@+id/track_day_4" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center" android:text="V&#10;·" android:textSize="12sp" android:textColor="#5b6678" />
+  <TextView android:id="@+id/track_day_5" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center" android:text="S&#10;·" android:textSize="12sp" android:textColor="#5b6678" />
+  <TextView android:id="@+id/track_day_6" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="44dp" android:gravity="center" android:text="D&#10;·" android:textSize="12sp" android:textColor="#5b6678" />
+ </LinearLayout>
+ <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="vertical">
+ <LinearLayout android:id="@+id/track_row_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="60dp" android:gravity="center_vertical" android:paddingTop="4dp" android:paddingBottom="4dp">
+  <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+   <TextView android:id="@+id/track_name_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tu hábito" android:textSize="14sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" android:textColor="#0d1220" />
+   <TextView android:id="@+id/track_detail_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="Pendiente para hoy" android:textSize="11sp" android:maxLines="2" android:ellipsize="end" android:textColor="#5b6678" />
+  </LinearLayout>
+  <TextView android:id="@+id/track_sub_0" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="−" android:textSize="23sp" android:textColor="#5b6678" android:contentDescription="Deshacer una marca" />
+  <TextView android:id="@+id/track_add_0" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="○" android:textSize="23sp" android:textColor="#0b7f70" android:background="@drawable/track_today" android:contentDescription="Marcar hábito" />
+ </LinearLayout>
+ <LinearLayout android:id="@+id/track_row_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="60dp" android:gravity="center_vertical" android:paddingTop="4dp" android:paddingBottom="4dp">
+  <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+   <TextView android:id="@+id/track_name_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tu hábito" android:textSize="14sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" android:textColor="#0d1220" />
+   <TextView android:id="@+id/track_detail_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="Pendiente para hoy" android:textSize="11sp" android:maxLines="2" android:ellipsize="end" android:textColor="#5b6678" />
+  </LinearLayout>
+  <TextView android:id="@+id/track_sub_1" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="−" android:textSize="23sp" android:textColor="#5b6678" android:contentDescription="Deshacer una marca" />
+  <TextView android:id="@+id/track_add_1" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="○" android:textSize="23sp" android:textColor="#0b7f70" android:background="@drawable/track_today" android:contentDescription="Marcar hábito" />
+ </LinearLayout>
+ <LinearLayout android:id="@+id/track_row_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="60dp" android:gravity="center_vertical" android:paddingTop="4dp" android:paddingBottom="4dp">
+  <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+   <TextView android:id="@+id/track_name_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tu hábito" android:textSize="14sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" android:textColor="#0d1220" />
+   <TextView android:id="@+id/track_detail_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="Pendiente para hoy" android:textSize="11sp" android:maxLines="2" android:ellipsize="end" android:textColor="#5b6678" />
+  </LinearLayout>
+  <TextView android:id="@+id/track_sub_2" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="−" android:textSize="23sp" android:textColor="#5b6678" android:contentDescription="Deshacer una marca" />
+  <TextView android:id="@+id/track_add_2" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="○" android:textSize="23sp" android:textColor="#0b7f70" android:background="@drawable/track_today" android:contentDescription="Marcar hábito" />
+ </LinearLayout>
+ <TextView android:id="@+id/track_empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_marginBottom="16dp" android:text="Toca para empezar en Proto" android:textSize="15sp" android:gravity="center" android:visibility="gone" android:textColor="#0d1220" />
+ </LinearLayout>
+ <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:gravity="center_vertical">
+  <TextView android:id="@+id/track_prev" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="‹" android:textSize="26sp" android:textColor="#0b7f70" android:contentDescription="Hábitos anteriores" />
+  <TextView android:id="@+id/track_page" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:gravity="center" android:text="MIS HÁBITOS" android:textSize="11sp" android:textColor="#5b6678" />
+  <TextView android:id="@+id/track_next" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="›" android:textSize="26sp" android:textColor="#0b7f70" android:contentDescription="Siguientes hábitos" />
+ </LinearLayout>
+</LinearLayout>

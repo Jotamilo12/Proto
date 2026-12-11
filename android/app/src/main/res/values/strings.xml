@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Proto</string>
+    <string name="widget_habitos_label">4. Mis hábitos</string>
+    <string name="widget_habitos_description">Marca, suma o deshaz hábitos. Progreso de hoy, racha y semana de un vistazo.</string>
+    <string name="widget_hoy_label">1. Hoy</string>
+    <string name="widget_hoy_description">Tus hábitos de hoy: cuántos llevas y los siguientes pendientes.</string>
+    <string name="widget_progreso_label">2. Mi meta</string>
+    <string name="widget_progreso_description">Día actual de tu meta, días restantes y cumplimiento.</string>
+    <string name="widget_metas_label">3. Racha</string>
+    <string name="widget_metas_description">Tu racha de días cumplidos, protectores y actividades flexibles.</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#f3f5f9</item>
+        <item name="android:navigationBarColor">#f3f5f9</item>
+        <item name="android:colorAccent">#0e9c8a</item>
+        <item name="android:windowBackground">@color/app_startup_background</item>
+    </style>
+    <style name="AppThemeDark" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#080b14</item>
+        <item name="android:navigationBarColor">#080b14</item>
+        <item name="android:colorAccent">#61d7c5</item>
+        <item name="android:windowBackground">#080b14</item>
+    </style>
+</resources>

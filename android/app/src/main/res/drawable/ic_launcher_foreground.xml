@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- La «p» de Proto: el anillo de progreso y el palo, en un solo gesto. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M39,47 A15,15 0 1,1 51.4,61.77"
+        android:strokeWidth="8" android:strokeLineCap="round" android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="sweep" android:centerX="54" android:centerY="47">
+                <item android:offset="0.00" android:color="#FFA3E635" />
+                <item android:offset="0.28" android:color="#FF22D3A6" />
+                <item android:offset="0.33" android:color="#FF22D3A6" />
+                <item android:offset="0.45" android:color="#FFF97316" />
+                <item android:offset="0.50" android:color="#FFF97316" />
+                <item android:offset="0.75" android:color="#FFFBBF24" />
+                <item android:offset="1.00" android:color="#FFA3E635" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M35,47 L43,47 L43,76 A4,4 0 0,1 35,76 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="39" android:startY="80"
+                android:endX="39" android:endY="47"
+                android:startColor="#FFEF4F1A" android:endColor="#FFF97316" />
+        </aapt:attr>
+    </path>
+</vector>

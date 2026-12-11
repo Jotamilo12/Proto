@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp" android:background="@drawable/widget_background"
+    android:focusable="true" android:importantForAccessibility="yes">
+    <TextView android:id="@+id/widget_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="RACHA" android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.10"
+        android:textColor="#26786c" android:maxLines="1" android:ellipsize="end" />
+    <TextView android:id="@+id/widget_metric" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="5dp" android:text="🔥 0 días" android:textSize="24sp" android:textStyle="bold"
+        android:textColor="#172b36" android:maxLines="1" android:ellipsize="end" />
+    <ProgressBar android:id="@+id/widget_progress" style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="5dp" android:layout_marginTop="8dp" android:layout_marginBottom="9dp"
+        android:progressDrawable="@drawable/widget_progress" android:max="100" android:progress="0" android:importantForAccessibility="no" />
+    <TextView android:id="@+id/widget_first" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Abre Proto para encender tu racha." android:textSize="13sp" android:textColor="#243e4a"
+        android:maxLines="2" android:ellipsize="end" />
+    <TextView android:id="@+id/widget_second" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="7dp" android:text="" android:textSize="13sp" android:textColor="#243e4a"
+        android:maxLines="2" android:ellipsize="end" />
+    <TextView android:id="@+id/widget_footer" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:gravity="bottom" android:paddingTop="9dp"
+        android:text="Toca para ver tus logros" android:textColor="#4b6470" android:textSize="10sp"
+        android:maxLines="1" android:ellipsize="end" />
+</LinearLayout>

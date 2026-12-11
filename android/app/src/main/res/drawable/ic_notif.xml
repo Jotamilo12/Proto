@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono pequeño de notificación: la «p» de Proto en un solo color. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="56" android:viewportHeight="56">
+    <group android:translateX="-26" android:translateY="-26">
+        <path android:pathData="M39,47 A15,15 0 1,1 51.4,61.77"
+            android:strokeWidth="8" android:strokeLineCap="round"
+            android:strokeColor="#FFFFFFFF" android:fillColor="#00000000" />
+        <path android:pathData="M35,47 L43,47 L43,76 A4,4 0 0,1 35,76 Z" android:fillColor="#FFFFFFFF" />
+    </group>
+</vector>
